@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b2314,100:8B5A2B&height=200&section=header&text=MARIA%20NORONHA&fontSize=46&fontColor=ffe9c7&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b2314,50:8B5A2B,100:f4a6c0&height=230&section=header&text=MARIA%20NORONHA&fontSize=50&fontColor=ffe3ee&fontAlignY=38&desc=Web%20%7C%20Mobile%20%7C%20AI&descSize=18&descColor=ffd6e5&descAlignY=60&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=E8B04A&center=true&vCenter=true&width=800&lines=Hi,+I'm+Maria+Noronha!;Systems+Analysis+and+Development+student;Web+and+mobile+development+%2B+AI;Undergraduate+research+fellow" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=E0789B&center=true&vCenter=true&width=800&lines=Hi,+I'm+Maria+Noronha!;Systems+Analysis+and+Development+student;Web+and+mobile+development+%2B+AI;Undergraduate+research+fellow" />
 </p>
 
 <p align="center">
@@ -58,12 +58,12 @@ A web and mobile application that combines psychological techniques and interact
 - Cisco: Using Computers and Mobile Devices (2025)
 - Fundação Bradesco: IT Fundamentals, Hardware and Software (2025)
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marianoronha&show_icons=true&theme=gruvbox" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marianoronha&layout=compact&theme=gruvbox" height="160" />
+  <a href="https://github.com/marianoronha?tab=followers"><img src="https://img.shields.io/github/followers/marianoronha?style=for-the-badge&logo=github&color=8B5A2B&labelColor=3b2314"></a>
+  <img src="https://komarev.com/ghpvc/?username=marianoronha&style=for-the-badge&color=8B5A2B&labelColor=3b2314&label=PROFILE+VIEWS">
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5A2B,100:3b2314&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f4a6c0,50:8B5A2B,100:3b2314&height=100&section=footer" />
 </p>
