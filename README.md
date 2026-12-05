@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="bear.svg" width="220" alt="Animated pixel art bear" />
+  <img src="bear-bunny.svg" width="400" alt="Animated pixel art bear and bunny holding a flower" />
 </p>
 
 <p align="center">
@@ -60,8 +60,8 @@ A web and mobile application that combines psychological techniques and interact
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=gruvbox" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=gruvbox" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=marianoronha&show_icons=true&theme=gruvbox" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marianoronha&layout=compact&theme=gruvbox" height="160" />
 </p>
 
 <p align="center">
